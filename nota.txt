@@ -4,3 +4,4 @@ Segunda linha do arquivo.
 AAAA
 Linha criada na Branch
 Atualização feita no master.
+Linha adicionada na nova-feature.
