@@ -1,4 +1,4 @@
-Meu primeiro arquivo versionado.
+Linha alterada no master.
 Segunda linha do arquivo.
 AAAA
 Linha criada na Branch
