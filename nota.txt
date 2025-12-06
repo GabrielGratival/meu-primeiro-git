@@ -1,2 +1,2 @@
 Meu primeiro arquivo versionado.
-
+Segunda linha do arquivo.
